@@ -13,6 +13,7 @@ import Settings from "./pages/Settings.jsx";
 import Notifications from "./pages/Notifications.jsx";
 import Faq from "./pages/Faq.jsx";
 import Callback from "./pages/Callback.jsx";
+import Wallet from "./pages/Wallet.jsx";
 import "./index.css";
 import SignUp from "./pages/SignUp.jsx";
 import Protected from "./Protected.jsx";
@@ -41,6 +42,7 @@ const router = createBrowserRouter([
           { path: "settings", element: <Settings /> },
           { path: "notifications", element: <Notifications /> },
           { path: "faq", element: <Faq /> },
+          { path: "wallet", element: <Wallet /> },
         ],
       },
     ],

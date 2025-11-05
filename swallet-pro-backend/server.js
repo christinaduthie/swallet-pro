@@ -510,7 +510,7 @@ app.get("/api/groups", async (req) => {
      LEFT JOIN group_members gm_all ON gm_all.group_id = g.id
      LEFT JOIN transactions t ON t.group_id = g.id
      LEFT JOIN group_configs gc ON gc.group_id = g.id
-     GROUP BY g.id, gc.purpose, gc.auto_pay_enabled, gc.approval_threshold
+     GROUP BY g.id, g.name, g.currency, g.created_at, gc.purpose, gc.auto_pay_enabled, gc.approval_threshold
      ORDER BY g.created_at DESC`,
     [normalizeEmail(req.user.email)]
   );
